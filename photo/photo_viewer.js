@@ -79,8 +79,8 @@ function loadBerkeleyPlantsPhotos() {
 }
 
 function loadBerkeleyBackdropsPhotos() {
-    getAllImagesScrollingWrapper("california/berkeley_backdrops", 6)
-    getAllImagesModal("california/berkeley_backdrops", 6)
+    getAllImagesScrollingWrapper("california/berkeley_backdrops", 9)
+    getAllImagesModal("california/berkeley_backdrops", 9)
 }
 
 function loadKingsCanyonPhotos() {
